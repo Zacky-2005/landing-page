@@ -1,0 +1,176 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+}
+
+header {
+    background-color: #1F2937;
+    color: #E5E7EB;
+    padding: 16px 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero {
+    background-color: #1F2937;
+    color: #E5E7EB;
+    padding: 80px 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+footer {
+    background-color: #1F2937;
+    color: #E5E7EB;
+    text-align: center;
+    padding: 24px;
+}
+
+.logo {
+    font-size: 24px;
+    color: #F9FAF8;
+    font-weight: 700;
+}
+
+nav {
+    display: flex;
+    gap: 24px;
+}
+
+nav a {
+    font-size: 18px;
+    color: #E5E7EB;
+    text-decoration: none;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 900;
+    color: #F9FAF8;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #E5E7EB;
+    line-height: 1.4;
+}
+
+.hero button {
+    background-color: #3882F6;
+    color: #F9FAF8;
+    font-size: 18px;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+.experiences h2 {
+    font-size: 36px;
+    font-weight: 900;
+    color: #1F2937;
+}
+
+.experiences {
+    display: flex;
+    flex-direction: column;
+    padding: 48px;
+    gap: 32px;
+}
+
+.cards {
+    display: flex;
+    gap: 32px;
+    padding-top: 16px;
+}
+
+.cards img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.cards article {
+    flex: 1;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.cards h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1F2937;
+}
+
+.cards p {
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+.quote {
+    background-color: #E5E7EB;
+    padding: 64px 120px;
+}
+
+.quote blockquote {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+    margin-bottom: 16px;
+}
+
+.quote cite {
+    display: block;
+    text-align: right;
+    font-size: 18px;
+    font-weight: 700;
+    color: #1F2937;
+}
+
+.cta {
+    background-color: #3882F6;
+    padding: 32px 64px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cta h2 {
+    font-size: 24px;
+    color: #F9FAF8;
+}
+
+.cta p {
+    font-size: 18px;
+    color: #E5E7EB;
+    line-height: 1.4;
+}
+
+.cta button {
+    background-color: #F9FAF8;
+    color: #3882F6;
+    font-size: 18px;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.cta-text {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 75%;
+}
